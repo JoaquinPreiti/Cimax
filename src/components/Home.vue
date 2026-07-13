@@ -24,8 +24,8 @@
                     <select v-model="filtroAdulto"
                         class="px-4 py-2 rounded-xl bg-white shadow-md text-gray-700 outline-none focus:ring-2 focus:ring-pink-500 focus:bg-pink-50">
                         <option value="">Todas</option>
-                        <option value="true">Solo Adultos</option>
-                        <option value="false">No Adultos</option>
+                        <option value="true">No Adultos</option>
+                        <option value="false">Solo Adultos</option>
                     </select>
                 </form>
 
